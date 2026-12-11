@@ -28,7 +28,7 @@ if AUTOMIGRATE == None:
     raise NameError("AUTOMIGRATE enviroment variable not found")
 
 if AUTOMIGRATE == True:
-    print("\nAutomigrate enabled, but you still have to make the migrations yourself.\n")
+    print("\nAutomigrate enabled, but you still have to create the migrations yourself.\n")
     utility = ManagementUtility(["manage.py", "migrate"])
     utility.execute()
 
